@@ -1,0 +1,24 @@
+=== Browser History Forensic Analysis ===
+
+Most Visited Domains:
+domain
+google.com     4
+amazon.com     3
+youtube.com    1
+Name: count, dtype: int64
+
+Recent Activity:
+          timestamp       domain                               search
+7  2026-04-19 12:00   google.com       what time does applebees close
+6  2026-04-19 11:30   amazon.com                    paperwhite kindle
+5  2026-04-19 11:00   amazon.com                  external hard drive
+4  2026-04-19 10:15   google.com         how to recover deleted files
+3  2026-04-19 10:00   amazon.com                      snake repellent
+2  2026-04-19 09:10   google.com  what year was the gamecube released
+1  2026-04-19 09:05  youtube.com               firework by Katy Perry
+0  2026-04-19 08:00   google.com              digital forensics tools
+
+Potentially Suspicious Searches:
+          timestamp      domain                        search
+0  2026-04-19 08:00  google.com       digital forensics tools
+4  2026-04-19 10:15  google.com  how to recover deleted files
